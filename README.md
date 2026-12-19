@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.pindropped/pindropped-mcp -->
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pindropped-pindropped-mcp-e571e957/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pindropped-pindropped-mcp-e571e957)
+
 [![Pindropped Mcp score on AI Agents Listing](https://aiagentslisting.com/pindropped-mcp/badge.svg?variant=score)](https://aiagentslisting.com/mcp/pindropped-mcp)
 
 <img src="https://raw.githubusercontent.com/pindropped/pindropped-mcp/main/assets/logo-400.png" alt="PinDropped logo" width="96" align="right">
